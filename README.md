@@ -49,4 +49,4 @@ Never upload your actual `.env` file or API keys to GitHub.
 
 ## Live Deployment
 
-url
+View Live AI Chat Application: https://chatapp-ochre-one.vercel.app
